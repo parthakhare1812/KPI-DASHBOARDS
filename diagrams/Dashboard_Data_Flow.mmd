@@ -1,0 +1,8 @@
+flowchart TD
+A[CSV source: synthetic sales orders] --> B[Python / Pandas]
+B --> C[Schema and calculation checks]
+C --> D[Filtered analytical dataset]
+D --> E[Metric aggregation]
+E --> F[Streamlit application]
+F --> G[Plotly visualizations]
+F --> H[Filtered CSV export]

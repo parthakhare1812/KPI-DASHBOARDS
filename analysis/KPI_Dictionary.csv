@@ -1,0 +1,12 @@
+KPI,Unit,Formula,Interpretation_Caveat,KPI_Group
+Gross Sales,INR,SUM(gross_sales_inr),Before discounts,Revenue
+Discount Amount,INR,SUM(discount_amount_inr),Total discount value,Discount
+Net Revenue,INR,SUM(net_revenue_inr),Gross sales less discounts,Revenue
+Recorded Product Cost,INR,SUM(total_cost_inr),Product cost only; excludes overhead and other expenses,Cost
+Recorded Profit,INR,Net Revenue - Recorded Product Cost,Not operating profit or net income,Profitability
+Recorded-Cost Margin,%,Recorded Profit / Net Revenue * 100,Not audited net margin,Profitability
+Orders,Count,COUNT DISTINCT(order_id),One row per order in current dataset,Volume
+Units Sold,Units,SUM(quantity),Quantity across orders,Volume
+Average Order Value,INR,Net Revenue / Orders,Uses distinct order count,Revenue
+Weighted Discount Rate,%,Discount Amount / Gross Sales * 100,Weighted by gross sales,Discount
+Revenue Growth,%,(Current - Prior) / Prior * 100,Like-for-like periods; undefined when prior is zero,Trend

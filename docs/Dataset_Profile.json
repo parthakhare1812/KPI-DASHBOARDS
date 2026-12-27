@@ -1,0 +1,24 @@
+{
+  "dataset": "synthetic_sales_orders.csv",
+  "records": 12000,
+  "columns": 18,
+  "date_min": "2024-01-01",
+  "date_max": "2025-12-30",
+  "unique_orders": 12000,
+  "regions": [
+    "Central",
+    "East",
+    "North",
+    "South",
+    "West"
+  ],
+  "categories": [
+    "Apparel",
+    "Furniture",
+    "Home & Kitchen",
+    "Office Supplies",
+    "Technology"
+  ],
+  "synthetic": true,
+  "seed": 20261227
+}

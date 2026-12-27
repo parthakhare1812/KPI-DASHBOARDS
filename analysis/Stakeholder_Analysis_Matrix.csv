@@ -1,0 +1,7 @@
+Stakeholder,Role,Information_Needs,Responsibilities,Interest,Influence,Engagement_Approach
+Sales Director,Executive sponsor / decision authority,"Performance overview, trends, growth and risks",Approve business priorities and decisions,High,High,Manage closely
+Regional Sales Manager,Operational stakeholder,"Regional targets, city performance and comparisons",Validate regional context and investigate variances,High,High,Manage closely
+Category Manager,Operational stakeholder,"Product/category revenue, units and profitability",Validate product mix and propose investigation areas,High,Medium,Keep engaged
+Finance Analyst,Data and KPI authority (scenario role),"Revenue, discounts, cost and profit definitions",Validate calculation logic and financial definitions,High,High,Manage closely
+Business Analyst,Analysis and facilitation role,"Requirements, evidence, assumptions and traceability","Document needs, analyze data and communicate findings",High,High,Coordinate
+Data / BI Analyst,Technical delivery stakeholder,"Data quality, refresh, transformations and dashboard logic",Validate data pipeline and dashboard calculations,Medium,High,Keep engaged

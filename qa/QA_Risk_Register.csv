@@ -1,0 +1,6 @@
+risk_id,risk,severity,mitigation_or_next_step,status
+R-01,Dashboard UI not independently browser-tested,Medium,Perform manual browser testing across supported screen sizes,Pending
+R-02,Profit excludes operating expenses and non-product costs,High,Keep label as recorded profit; obtain full finance model for real use,Open
+R-03,Synthetic patterns may be mistaken for market evidence,High,Retain simulation disclaimers on dashboard and presentation,Controlled
+R-04,City coordinates are approximate display points,Low,Validate authoritative coordinates before real deployment,Open
+R-05,No independent stakeholder UAT completed,Medium,Conduct UAT with representative users in a real engagement,Pending

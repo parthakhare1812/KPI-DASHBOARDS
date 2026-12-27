@@ -1,0 +1,1 @@
+Stage 7 portfolio assets: 15-slide presentation, executive summary, case study, 7-slide LinkedIn carousel (PPTX/PDF), LinkedIn post, chart images and editable Mermaid diagrams. Synthetic-data simulation only; UAT remains pending.

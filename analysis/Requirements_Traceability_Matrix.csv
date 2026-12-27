@@ -1,0 +1,13 @@
+Requirement_ID,Requirement_Statement,Dashboard_Component,Verification_Method,Evidence_Artifact,Status
+BR-01,Executive overview,"KPI cards, overview tab",KPI reconciliation test,Dashboard screenshot,Implemented
+BR-02,Filters by period and dimensions,Sidebar controls,Change each filter and verify recalculation,Filter test log,Implemented
+FR-01,Load CSV,load_data(),File loads and expected columns exist,Dataset profile,Implemented
+FR-02,Validate data,validate_and_analyze.py,"No missing values, duplicates or formula mismatches in baseline dataset",Stage 2 validation JSON,Validated for synthetic dataset
+FR-03,Calculate KPIs,metrics and KPI expressions,Reconcile totals to filtered source rows,KPI reconciliation,Implemented; synthetic data
+FR-04,Interactive filtering,Sidebar controls,Each filter changes all relevant outputs,Dashboard test,Implemented
+FR-05,Monthly trend,Revenue trajectory chart,Monthly totals equal grouped source records,Monthly KPI CSV,Implemented
+FR-06,Regional comparison,Regional Intelligence tab,Region totals reconcile to source,Regional KPI CSV,Implemented
+FR-07,Product/category analysis,Product Profitability tab,Product and category totals reconcile,Product ranking CSV,Implemented
+FR-08,Top/bottom products,Ranked tables,Tables match sorted filtered data,Dashboard test,Implemented
+FR-09,Definitions and limitations,Data & KPI Notes tab,Definitions and synthetic disclaimer visible,Screenshot / review,Implemented
+FR-10,Filtered export,CSV download control,Export rows match current filters,Export test,Implemented

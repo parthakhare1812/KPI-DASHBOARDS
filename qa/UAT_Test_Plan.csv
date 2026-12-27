@@ -1,0 +1,7 @@
+uat_id,persona,scenario,acceptance_criteria,execution_status,business_owner
+UAT-01,Sales Director,Review executive KPIs and period comparisons,KPI cards show agreed measures and comparable period context,Pending,Business owner
+UAT-02,Regional Manager,Filter one region and compare city results,All visuals and regional table reflect selected region,Pending,Regional representative
+UAT-03,Category Manager,Review product ranking and margin scatter,Product list and category metrics reconcile with approved definitions,Pending,Category representative
+UAT-04,Finance Analyst,"Validate revenue, discount, cost and profit definitions",Finance confirms formula definitions and exclusions,Pending,Finance owner
+UAT-05,Data/BI Analyst,"Test date, category, channel and segment filters",Filters work together and handle no-result state,Pending,Data/BI representative
+UAT-06,Business user,Export filtered data,CSV export matches visible filtered dataset,Pending,Representative user

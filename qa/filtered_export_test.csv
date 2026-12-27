@@ -1,0 +1,287 @@
+order_id,order_date,region,state,city,sales_channel,customer_segment,product_category,product_name,quantity,unit_price_inr,discount_pct,gross_sales_inr,discount_amount_inr,net_revenue_inr,unit_cost_inr,total_cost_inr,profit_inr
+ORD-000030,2025-04-14,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Smartphone,1,23171.64,0.019,23171.64,440.26,22731.38,17381.71,17381.71,5349.67
+ORD-000031,2025-04-25,South,Karnataka,Bengaluru,Online,Small Business,Technology,Smartphone,1,24793.31,0.039,24793.31,966.94,23826.37,17712.98,17712.98,6113.39
+ORD-000037,2025-07-21,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Laptop,5,50884.8,0.039,254424.0,9922.54,244501.46,41195.98,205979.9,38521.56
+ORD-000085,2024-09-10,South,Kerala,Kochi,Online,Consumer,Technology,Monitor,1,15106.87,0.086,15106.87,1299.19,13807.68,10022.92,10022.92,3784.76
+ORD-000096,2025-03-17,South,Telangana,Hyderabad,Online,Corporate,Technology,Smartphone,3,24351.19,0.034,73053.57,2483.82,70569.75,18488.75,55466.25,15103.5
+ORD-000146,2024-06-25,South,Telangana,Hyderabad,Online,Consumer,Technology,Smartphone,3,23015.71,0.056,69047.13,3866.64,65180.49,17574.48,52723.44,12457.05
+ORD-000192,2024-04-24,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Laptop,1,51856.15,0.143,51856.15,7415.43,44440.72,39908.64,39908.64,4532.08
+ORD-000217,2025-05-12,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,3,24650.96,0.024,73952.88,1774.87,72178.01,18551.77,55655.31,16522.7
+ORD-000277,2024-05-20,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,3,14726.81,0.066,44180.43,2915.91,41264.52,10599.19,31797.57,9466.95
+ORD-000311,2024-04-20,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,4,22875.22,0.006,91500.88,549.01,90951.87,17971.53,71886.12,19065.75
+ORD-000407,2024-09-30,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,1,14312.37,0.136,14312.37,1946.48,12365.89,10536.84,10536.84,1829.05
+ORD-000498,2024-04-23,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,1,14837.22,0.006,14837.22,89.02,14748.2,10034.95,10034.95,4713.25
+ORD-000503,2024-04-21,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,2,14998.38,0.082,29996.76,2459.73,27537.03,10599.02,21198.04,6338.99
+ORD-000504,2025-12-25,South,Kerala,Kochi,Online,Corporate,Technology,Monitor,2,13978.21,0.061,32988.58,2012.3,30976.28,9910.01,19820.02,11156.26
+ORD-000527,2025-05-06,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,3,25201.59,0.202,75604.77,15272.16,60332.61,18216.17,54648.51,5684.1
+ORD-000567,2024-09-28,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Headphones,2,3241.3,0.065,6482.6,421.37,6061.23,1856.03,3712.06,2349.17
+ORD-000620,2024-12-18,South,Kerala,Kochi,Online,Corporate,Technology,Laptop,1,52654.07,0.001,62131.8,62.13,62069.67,37667.77,37667.77,24401.9
+ORD-000657,2024-12-11,South,Kerala,Kochi,Online,Small Business,Technology,Laptop,1,50676.12,0.095,59797.82,5680.79,54117.03,40069.59,40069.59,14047.44
+ORD-000713,2025-08-01,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Monitor,2,15286.13,0.019,30572.26,580.87,29991.39,10345.95,20691.9,9299.49
+ORD-000717,2024-12-01,South,Telangana,Hyderabad,Online,Consumer,Technology,Smartphone,1,24619.19,0.022,29050.64,639.11,28411.53,17939.23,17939.23,10472.3
+ORD-000777,2025-08-22,South,Telangana,Hyderabad,Online,Small Business,Technology,Smartphone,3,24167.74,0.146,72503.22,10585.47,61917.75,18517.48,55552.44,6365.31
+ORD-000919,2025-07-16,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Monitor,2,15423.38,0.075,30846.76,2313.51,28533.25,10319.2,20638.4,7894.85
+ORD-000922,2025-11-07,South,Telangana,Hyderabad,Online,Corporate,Technology,Headphones,1,3245.22,0.081,3829.36,310.18,3519.18,1888.79,1888.79,1630.39
+ORD-000988,2024-12-28,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,2,13718.47,0.086,32375.59,2784.3,29591.29,10405.91,20811.82,8779.47
+ORD-001000,2025-02-15,South,Karnataka,Bengaluru,Online,Corporate,Technology,Laptop,2,55379.26,0.054,110758.52,5980.96,104777.56,39625.38,79250.76,25526.8
+ORD-001035,2024-01-06,South,Telangana,Hyderabad,Online,Consumer,Technology,Headphones,2,3477.75,0.09,6955.5,626.0,6329.5,1872.46,3744.92,2584.58
+ORD-001115,2025-01-23,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,5,49147.82,0.176,245739.1,43250.08,202489.02,37825.52,189127.6,13361.42
+ORD-001125,2024-05-31,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Headphones,2,3260.64,0.124,6521.28,808.64,5712.64,1954.94,3909.88,1802.76
+ORD-001154,2025-06-03,South,Telangana,Hyderabad,Online,Consumer,Technology,Laptop,1,50313.69,0.051,50313.69,2566.0,47747.69,39088.36,39088.36,8659.33
+ORD-001251,2024-11-14,South,Kerala,Kochi,Online,Small Business,Technology,Monitor,1,13898.66,0.103,16400.42,1689.24,14711.18,10123.21,10123.21,4587.97
+ORD-001259,2024-03-27,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Headphones,1,3171.12,0.087,3171.12,275.89,2895.23,1956.74,1956.74,938.49
+ORD-001333,2024-10-13,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Headphones,4,3175.55,0.036,14988.6,539.59,14449.01,1827.94,7311.76,7137.25
+ORD-001404,2024-02-27,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,2,3257.62,0.153,6515.24,996.83,5518.41,1930.63,3861.26,1657.15
+ORD-001461,2025-08-17,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,2,14749.73,0.044,29499.46,1297.98,28201.48,10445.61,20891.22,7310.26
+ORD-001511,2024-09-20,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,4,15107.13,0.109,60428.52,6586.71,53841.81,10503.19,42012.76,11829.05
+ORD-001519,2025-06-05,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,23960.48,0.099,23960.48,2372.09,21588.39,18458.83,18458.83,3129.56
+ORD-001524,2025-12-18,South,Kerala,Kochi,Online,Corporate,Technology,Monitor,1,14443.9,0.16,17043.8,2727.01,14316.79,10365.92,10365.92,3950.87
+ORD-001576,2025-09-05,South,Telangana,Hyderabad,Online,Small Business,Technology,Headphones,1,3197.05,0.109,3197.05,348.48,2848.57,1921.85,1921.85,926.72
+ORD-001621,2025-04-29,South,Telangana,Hyderabad,Online,Small Business,Technology,Smartphone,2,24754.65,0.04,49509.3,1980.37,47528.93,17852.05,35704.1,11824.83
+ORD-001649,2025-12-26,South,Kerala,Kochi,Online,Corporate,Technology,Monitor,1,14437.06,0.029,17035.73,494.04,16541.69,10527.65,10527.65,6014.04
+ORD-001823,2024-08-16,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Monitor,1,14657.19,0.056,14657.19,820.8,13836.39,10033.86,10033.86,3802.53
+ORD-001865,2024-09-15,South,Telangana,Hyderabad,Online,Small Business,Technology,Headphones,1,3243.62,0.077,3243.62,249.76,2993.86,1918.43,1918.43,1075.43
+ORD-001882,2024-04-06,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,14179.57,0.018,14179.57,255.23,13924.34,10457.27,10457.27,3467.07
+ORD-001901,2025-08-31,South,Kerala,Kochi,Online,Small Business,Technology,Smartphone,1,23366.87,0.036,23366.87,841.21,22525.66,16687.08,16687.08,5838.58
+ORD-001909,2025-11-02,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,2,49419.23,0.047,116629.38,5481.58,111147.8,38845.78,77691.56,33456.24
+ORD-001996,2025-02-09,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Laptop,1,48328.3,0.049,48328.3,2368.09,45960.21,38952.09,38952.09,7008.12
+ORD-002083,2025-03-04,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Monitor,1,13783.43,0.073,13783.43,1006.19,12777.24,10076.41,10076.41,2700.83
+ORD-002092,2025-07-28,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,3,50735.35,0.195,152206.05,29680.18,122525.87,36344.27,109032.81,13493.06
+ORD-002109,2024-05-16,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,1,51008.11,0.035,51008.11,1785.28,49222.83,40804.91,40804.91,8417.92
+ORD-002119,2024-08-07,South,Kerala,Kochi,Online,Corporate,Technology,Laptop,4,51870.41,0.06,207481.64,12448.9,195032.74,37262.17,149048.68,45984.06
+ORD-002152,2025-07-10,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,1,3099.49,0.069,3099.49,213.86,2885.63,1873.92,1873.92,1011.71
+ORD-002192,2024-07-19,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,2,53590.32,0.021,107180.64,2250.79,104929.85,40095.13,80190.26,24739.59
+ORD-002227,2025-10-27,South,Telangana,Hyderabad,Online,Consumer,Technology,Headphones,1,3095.47,0.052,3652.65,189.94,3462.71,1848.48,1848.48,1614.23
+ORD-002261,2025-04-23,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Headphones,1,3106.13,0.11,3106.13,341.67,2764.46,1901.48,1901.48,862.98
+ORD-002263,2025-05-08,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,2,51699.65,0.064,103399.3,6617.56,96781.74,38381.04,76762.08,20019.66
+ORD-002279,2025-01-14,South,Kerala,Kochi,Online,Small Business,Technology,Laptop,1,52249.5,0.042,52249.5,2194.48,50055.02,38675.16,38675.16,11379.86
+ORD-002327,2024-05-13,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Monitor,2,14411.44,0.019,28822.88,547.63,28275.25,10276.29,20552.58,7722.67
+ORD-002376,2024-10-18,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,1,3428.18,0.045,4045.25,182.04,3863.21,1938.98,1938.98,1924.23
+ORD-002554,2024-11-12,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,2,23913.81,0.07,56436.59,3950.56,52486.03,18045.75,36091.5,16394.53
+ORD-002557,2024-01-20,South,Karnataka,Bengaluru,Online,Corporate,Technology,Monitor,1,15830.15,0.028,15830.15,443.24,15386.91,10074.09,10074.09,5312.82
+ORD-002575,2024-01-08,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Headphones,1,3013.3,0.056,3013.3,168.74,2844.56,1952.14,1952.14,892.42
+ORD-002711,2025-09-06,South,Telangana,Hyderabad,Online,Small Business,Technology,Smartphone,1,24184.17,0.118,24184.17,2853.73,21330.44,17570.59,17570.59,3759.85
+ORD-002720,2024-11-08,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Monitor,2,13536.58,0.057,31946.33,1820.94,30125.39,10352.55,20705.1,9420.29
+ORD-002760,2024-07-05,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Headphones,2,2832.95,0.056,5665.9,317.29,5348.61,1970.66,3941.32,1407.29
+ORD-002781,2024-08-04,South,Kerala,Kochi,Online,Small Business,Technology,Smartphone,4,23620.84,0.047,94483.36,4440.72,90042.64,18533.49,74133.96,15908.68
+ORD-002783,2024-12-11,South,Karnataka,Bengaluru,Online,Small Business,Technology,Monitor,1,14425.15,0.077,17021.68,1310.67,15711.01,10535.04,10535.04,5175.97
+ORD-002835,2025-05-24,South,Telangana,Hyderabad,Online,Corporate,Technology,Monitor,1,14075.0,0.064,14075.0,900.8,13174.2,9935.62,9935.62,3238.58
+ORD-002848,2024-02-23,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,2,14718.98,0.095,29437.96,2796.61,26641.35,10271.31,20542.62,6098.73
+ORD-002905,2025-02-05,South,Telangana,Hyderabad,Online,Corporate,Technology,Smartphone,1,23514.42,0.142,23514.42,3339.05,20175.37,18356.52,18356.52,1818.85
+ORD-002935,2025-03-10,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,1,48243.29,0.052,48243.29,2508.65,45734.64,39937.0,39937.0,5797.64
+ORD-003029,2024-05-28,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,2,51568.78,0.089,103137.56,9179.24,93958.32,38938.13,77876.26,16082.06
+ORD-003030,2024-06-20,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,23499.48,0.128,23499.48,3007.93,20491.55,18323.19,18323.19,2168.36
+ORD-003103,2024-10-10,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,1,52984.71,0.016,62521.96,1000.35,61521.61,39271.09,39271.09,22250.52
+ORD-003167,2025-03-06,South,Telangana,Hyderabad,Online,Consumer,Technology,Laptop,2,51161.44,0.033,102322.88,3376.66,98946.22,38273.53,76547.06,22399.16
+ORD-003172,2024-01-15,South,Karnataka,Bengaluru,Online,Corporate,Technology,Headphones,1,3358.42,0.043,3358.42,144.41,3214.01,1936.98,1936.98,1277.03
+ORD-003254,2024-08-31,South,Kerala,Kochi,Online,Small Business,Technology,Smartphone,2,23764.17,0.186,47528.34,8840.27,38688.07,18415.64,36831.28,1856.79
+ORD-003273,2025-05-29,South,Kerala,Kochi,Online,Consumer,Technology,Smartphone,1,24772.16,0.068,24772.16,1684.51,23087.65,17784.52,17784.52,5303.13
+ORD-003326,2024-01-24,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,1,54562.29,0.019,54562.29,1036.68,53525.61,38789.75,38789.75,14735.86
+ORD-003571,2024-01-04,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,3,3206.05,0.081,9618.15,779.07,8839.08,1893.85,5681.55,3157.53
+ORD-003675,2025-01-27,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,1,3086.87,0.029,3086.87,89.52,2997.35,1859.08,1859.08,1138.27
+ORD-003689,2024-06-18,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,3,3273.54,0.135,9820.62,1325.78,8494.84,1866.31,5598.93,2895.91
+ORD-003704,2025-07-23,South,Telangana,Hyderabad,Online,Corporate,Technology,Monitor,2,14259.49,0.015,28518.98,427.78,28091.2,10054.47,20108.94,7982.26
+ORD-003730,2024-02-12,South,Kerala,Kochi,Online,Small Business,Technology,Smartphone,3,24196.48,0.074,72589.44,5371.62,67217.82,18795.53,56386.59,10831.23
+ORD-003733,2025-01-29,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Laptop,1,52115.17,0.094,52115.17,4898.83,47216.34,38623.6,38623.6,8592.74
+ORD-003742,2025-04-14,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,1,25517.82,0.193,25517.82,4924.94,20592.88,18578.76,18578.76,2014.12
+ORD-003748,2025-08-21,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,23218.06,0.019,23218.06,441.14,22776.92,17997.36,17997.36,4779.56
+ORD-003773,2025-06-06,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,2,54551.27,0.067,109102.54,7309.87,101792.67,40252.75,80505.5,21287.17
+ORD-003805,2024-09-27,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,2,50687.08,0.034,101374.16,3446.72,97927.44,39582.99,79165.98,18761.46
+ORD-003808,2024-11-17,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,2,50858.28,0.064,120025.54,7681.63,112343.91,40174.17,80348.34,31995.57
+ORD-003816,2024-01-09,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Headphones,1,3074.58,0.09,3074.58,276.71,2797.87,1904.04,1904.04,893.83
+ORD-003832,2025-01-07,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,1,3282.22,0.118,3282.22,387.3,2894.92,1857.33,1857.33,1037.59
+ORD-003880,2025-12-25,South,Telangana,Hyderabad,Online,Corporate,Technology,Smartphone,2,24144.52,0.055,56981.07,3133.96,53847.11,17541.43,35082.86,18764.25
+ORD-003947,2025-01-12,South,Kerala,Kochi,Online,Consumer,Technology,Monitor,2,14652.2,0.184,29304.4,5392.01,23912.39,10206.85,20413.7,3498.69
+ORD-003971,2024-08-22,South,Telangana,Hyderabad,Online,Consumer,Technology,Headphones,1,2934.35,0.091,2934.35,267.03,2667.32,1922.51,1922.51,744.81
+ORD-004028,2025-05-08,South,Kerala,Kochi,Online,Consumer,Technology,Monitor,1,14583.8,0.225,14583.8,3281.36,11302.44,10011.91,10011.91,1290.53
+ORD-004050,2025-02-05,South,Telangana,Hyderabad,Online,Consumer,Technology,Smartphone,1,23411.57,0.061,23411.57,1428.11,21983.46,17408.72,17408.72,4574.74
+ORD-004057,2024-04-28,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Smartphone,3,23445.62,0.051,70336.86,3587.18,66749.68,18408.47,55225.41,11524.27
+ORD-004131,2025-06-28,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,2,52431.3,0.049,104862.6,5138.27,99724.33,40048.82,80097.64,19626.69
+ORD-004149,2025-09-12,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,22583.42,0.065,22583.42,1467.92,21115.5,17657.84,17657.84,3457.66
+ORD-004227,2024-06-04,South,Telangana,Hyderabad,Online,Small Business,Technology,Smartphone,1,24387.11,0.05,24387.11,1219.36,23167.75,18796.68,18796.68,4371.07
+ORD-004298,2024-12-21,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,2,53084.17,0.016,125278.64,2004.46,123274.18,37708.82,75417.64,47856.54
+ORD-004345,2025-03-24,South,Kerala,Kochi,Online,Corporate,Technology,Laptop,1,50380.82,0.062,50380.82,3123.61,47257.21,38847.07,38847.07,8410.14
+ORD-004435,2025-08-08,South,Karnataka,Bengaluru,Online,Small Business,Technology,Smartphone,3,23621.53,0.033,70864.59,2338.53,68526.06,17836.76,53510.28,15015.78
+ORD-004500,2025-11-27,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,1,53479.97,0.024,63106.36,1514.55,61591.81,38611.15,38611.15,22980.66
+ORD-004537,2025-01-23,South,Karnataka,Bengaluru,Online,Corporate,Technology,Laptop,3,51040.4,0.011,153121.2,1684.33,151436.87,40322.09,120966.27,30470.6
+ORD-004592,2025-09-10,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,2,14867.57,0.039,29735.14,1159.67,28575.47,10528.02,21056.04,7519.43
+ORD-004658,2024-04-04,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,3,3147.12,0.007,9441.36,66.09,9375.27,1808.19,5424.57,3950.7
+ORD-004665,2025-12-11,South,Telangana,Hyderabad,Online,Consumer,Technology,Laptop,1,52428.5,0.032,61865.63,1979.7,59885.93,37791.43,37791.43,22094.5
+ORD-004730,2025-09-26,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Smartphone,2,25191.04,0.019,50382.08,957.26,49424.82,17696.79,35393.58,14031.24
+ORD-004774,2025-10-17,South,Karnataka,Bengaluru,Online,Corporate,Technology,Laptop,1,52575.53,0.016,62039.13,992.63,61046.5,37773.77,37773.77,23272.73
+ORD-004782,2025-04-18,South,Kerala,Kochi,Online,Corporate,Technology,Smartphone,1,24347.81,0.074,24347.81,1801.74,22546.07,17856.21,17856.21,4689.86
+ORD-004801,2025-04-19,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,3,25011.87,0.036,75035.61,2701.28,72334.33,17859.37,53578.11,18756.22
+ORD-004844,2025-02-05,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Laptop,1,52623.13,0.031,52623.13,1631.32,50991.81,39720.6,39720.6,11271.21
+ORD-004863,2025-11-29,South,Telangana,Hyderabad,Online,Consumer,Technology,Headphones,4,3149.58,0.055,14866.02,817.63,14048.39,1925.31,7701.24,6347.15
+ORD-004865,2024-04-25,South,Telangana,Hyderabad,Online,Consumer,Technology,Laptop,2,51649.36,0.047,103298.72,4855.04,98443.68,41164.45,82328.9,16114.78
+ORD-004906,2024-05-04,South,Telangana,Hyderabad,Online,Small Business,Technology,Headphones,1,3028.93,0.085,3028.93,257.46,2771.47,1857.42,1857.42,914.05
+ORD-004920,2024-11-27,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,1,53302.32,0.122,62896.74,7673.4,55223.34,40517.34,40517.34,14706.0
+ORD-004939,2025-04-09,South,Telangana,Hyderabad,Online,Corporate,Technology,Monitor,1,14869.32,0.013,14869.32,193.3,14676.02,10381.08,10381.08,4294.94
+ORD-004948,2024-03-09,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,3,14429.71,0.082,43289.13,3549.71,39739.42,10139.18,30417.54,9321.88
+ORD-004992,2024-08-10,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Smartphone,1,23197.69,0.049,23197.69,1136.69,22061.0,18296.88,18296.88,3764.12
+ORD-005054,2025-07-30,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,2,25363.05,0.039,50726.1,1978.32,48747.78,19059.26,38118.52,10629.26
+ORD-005205,2025-07-10,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,4,53325.0,0.081,213300.0,17277.3,196022.7,39998.29,159993.16,36029.54
+ORD-005271,2024-08-07,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,2,23206.87,0.037,46413.74,1717.31,44696.43,17739.23,35478.46,9217.97
+ORD-005314,2025-12-01,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,4,50886.99,0.145,240186.59,34827.06,205359.53,37628.66,150514.64,54844.89
+ORD-005335,2025-01-16,South,Telangana,Hyderabad,Online,Small Business,Technology,Laptop,2,55860.6,0.11,111721.2,12289.33,99431.87,37174.96,74349.92,25081.95
+ORD-005376,2024-01-16,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,3,52682.12,0.032,158046.36,5057.48,152988.88,38555.81,115667.43,37321.45
+ORD-005408,2024-06-24,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,3,3231.9,0.094,9695.7,911.4,8784.3,1900.79,5702.37,3081.93
+ORD-005429,2024-03-22,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,14045.71,0.033,14045.71,463.51,13582.2,10171.56,10171.56,3410.64
+ORD-005459,2025-05-12,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Headphones,1,3225.6,0.088,3225.6,283.85,2941.75,1851.11,1851.11,1090.64
+ORD-005463,2024-03-11,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,3,3153.91,0.107,9461.73,1012.41,8449.32,1887.59,5662.77,2786.55
+ORD-005470,2024-08-25,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,3,3107.56,0.129,9322.68,1202.63,8120.05,1987.3,5961.9,2158.15
+ORD-005495,2024-02-20,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,5,52333.4,0.008,261667.0,2093.34,259573.66,39528.99,197644.95,61928.71
+ORD-005516,2025-04-05,South,Kerala,Kochi,Online,Consumer,Technology,Monitor,1,13871.52,0.126,13871.52,1747.81,12123.71,10175.17,10175.17,1948.54
+ORD-005527,2025-12-03,South,Telangana,Hyderabad,Online,Corporate,Technology,Monitor,3,14408.72,0.017,51006.87,867.12,50139.75,10366.52,31099.56,19040.19
+ORD-005587,2025-02-03,South,Karnataka,Bengaluru,Online,Corporate,Technology,Laptop,3,50597.32,0.165,151791.96,25045.67,126746.29,39212.44,117637.32,9108.97
+ORD-005599,2024-10-20,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,3,51886.3,0.033,183677.5,6061.36,177616.14,38423.23,115269.69,62346.45
+ORD-005630,2025-03-16,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,3,13991.04,0.182,41973.12,7639.11,34334.01,9546.57,28639.71,5694.3
+ORD-005683,2024-07-02,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Monitor,1,14483.4,0.16,14483.4,2317.34,12166.06,10511.18,10511.18,1654.88
+ORD-005698,2024-05-06,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,15007.23,0.043,15007.23,645.31,14361.92,10448.81,10448.81,3913.11
+ORD-005730,2024-10-09,South,Telangana,Hyderabad,Online,Corporate,Technology,Monitor,2,13400.79,0.106,31625.86,3352.34,28273.52,10542.15,21084.3,7189.22
+ORD-005804,2024-06-08,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Monitor,2,14266.94,0.019,28533.88,542.14,27991.74,10214.6,20429.2,7562.54
+ORD-005819,2024-02-13,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,23517.49,0.012,23517.49,282.21,23235.28,17972.61,17972.61,5262.67
+ORD-005846,2024-12-30,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,1,3096.26,0.035,3653.59,127.88,3525.71,1878.3,1878.3,1647.41
+ORD-005885,2024-10-23,South,Kerala,Kochi,Online,Consumer,Technology,Smartphone,3,24255.02,0.067,85862.77,5752.81,80109.96,17689.79,53069.37,27040.59
+ORD-005923,2024-01-11,South,Kerala,Kochi,Online,Corporate,Technology,Headphones,1,3256.67,0.023,3256.67,74.9,3181.77,1927.66,1927.66,1254.11
+ORD-005924,2025-11-30,South,Telangana,Hyderabad,Online,Consumer,Technology,Headphones,2,3103.68,0.057,7324.68,417.51,6907.17,1905.35,3810.7,3096.47
+ORD-005938,2025-04-14,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,13858.46,0.021,13858.46,291.03,13567.43,10273.5,10273.5,3293.93
+ORD-005971,2025-12-20,South,Telangana,Hyderabad,Online,Corporate,Technology,Headphones,2,3294.19,0.079,7774.29,614.17,7160.12,1886.42,3772.84,3387.28
+ORD-006083,2025-05-24,South,Telangana,Hyderabad,Online,Consumer,Technology,Smartphone,1,24832.23,0.016,24832.23,397.32,24434.91,18347.03,18347.03,6087.88
+ORD-006189,2025-07-20,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Monitor,4,14022.35,0.068,56089.4,3814.08,52275.32,10171.42,40685.68,11589.64
+ORD-006194,2024-07-14,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Headphones,1,3213.46,0.068,3213.46,218.52,2994.94,1920.65,1920.65,1074.29
+ORD-006319,2024-06-24,South,Kerala,Kochi,Online,Consumer,Technology,Smartphone,2,24162.58,0.041,48325.16,1981.33,46343.83,17978.07,35956.14,10387.69
+ORD-006343,2024-11-08,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,13868.36,0.044,16364.66,720.05,15644.61,10139.94,10139.94,5504.67
+ORD-006375,2024-06-24,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,1,52696.91,0.069,52696.91,3636.09,49060.82,37894.46,37894.46,11166.36
+ORD-006382,2024-05-01,South,Kerala,Kochi,Online,Small Business,Technology,Monitor,1,14045.4,0.054,14045.4,758.45,13286.95,9878.81,9878.81,3408.14
+ORD-006406,2025-08-16,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Headphones,3,3178.12,0.062,9534.36,591.13,8943.23,1888.51,5665.53,3277.7
+ORD-006411,2025-09-26,South,Karnataka,Bengaluru,Online,Small Business,Technology,Headphones,1,3119.89,0.059,3119.89,184.07,2935.82,2005.41,2005.41,930.41
+ORD-006634,2024-10-14,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,2,51558.7,0.069,121678.53,8395.82,113282.71,37639.4,75278.8,38003.91
+ORD-006664,2025-01-27,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,3,14911.87,0.056,44735.61,2505.19,42230.42,10330.88,30992.64,11237.78
+ORD-006681,2025-04-28,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,22861.64,0.042,22861.64,960.19,21901.45,17903.22,17903.22,3998.23
+ORD-006714,2025-06-11,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,1,50786.13,0.009,50786.13,457.08,50329.05,38217.86,38217.86,12111.19
+ORD-006725,2025-01-04,South,Telangana,Hyderabad,Online,Consumer,Technology,Laptop,4,55734.93,0.052,222939.72,11592.87,211346.85,39522.17,158088.68,53258.17
+ORD-006738,2025-09-16,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,3,25368.06,0.054,76104.18,4109.63,71994.55,17639.2,52917.6,19076.95
+ORD-006774,2025-10-07,South,Karnataka,Bengaluru,Online,Corporate,Technology,Smartphone,1,23095.75,0.128,27252.98,3488.38,23764.6,18033.82,18033.82,5730.78
+ORD-006784,2024-11-25,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Monitor,2,15069.3,0.082,35563.55,2916.21,32647.34,10546.95,21093.9,11553.44
+ORD-006861,2025-10-25,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,3,53040.88,0.042,187764.72,7886.12,179878.6,38811.84,116435.52,63443.08
+ORD-006914,2024-10-22,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,1,3101.97,0.011,3660.32,40.26,3620.06,1991.87,1991.87,1628.19
+ORD-006989,2024-11-29,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,23188.06,0.157,27361.91,4295.82,23066.09,18537.27,18537.27,4528.82
+ORD-006997,2025-07-15,South,Karnataka,Bengaluru,Online,Small Business,Technology,Monitor,1,15315.49,0.106,15315.49,1623.44,13692.05,10219.06,10219.06,3472.99
+ORD-007131,2024-04-24,South,Telangana,Hyderabad,Online,Consumer,Technology,Smartphone,2,24278.21,0.132,48556.42,6409.45,42146.97,18682.03,37364.06,4782.91
+ORD-007211,2024-02-15,South,Karnataka,Bengaluru,Online,Corporate,Technology,Laptop,2,54240.81,0.1,108481.62,10848.16,97633.46,40071.27,80142.54,17490.92
+ORD-007242,2024-06-20,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,5,53540.91,0.028,267704.55,7495.73,260208.82,40485.62,202428.1,57780.72
+ORD-007259,2025-09-12,South,Telangana,Hyderabad,Online,Consumer,Technology,Headphones,2,3285.65,0.032,6571.3,210.28,6361.02,1924.9,3849.8,2511.22
+ORD-007267,2024-07-11,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,4,2929.65,0.07,11718.6,820.3,10898.3,1839.75,7359.0,3539.3
+ORD-007277,2024-09-02,South,Karnataka,Bengaluru,Online,Corporate,Technology,Headphones,1,3063.4,0.009,3063.4,27.57,3035.83,1856.27,1856.27,1179.56
+ORD-007302,2024-01-01,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,2,52298.67,0.052,104597.34,5439.06,99158.28,38835.16,77670.32,21487.96
+ORD-007316,2024-06-28,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Smartphone,2,24064.74,0.011,48129.48,529.42,47600.06,17620.15,35240.3,12359.76
+ORD-007331,2024-01-25,South,Karnataka,Bengaluru,Online,Small Business,Technology,Laptop,3,51516.43,0.021,154549.29,3245.54,151303.75,38397.04,115191.12,36112.63
+ORD-007418,2025-03-28,South,Telangana,Hyderabad,Online,Small Business,Technology,Smartphone,2,24198.18,0.117,48396.36,5662.37,42733.99,17571.8,35143.6,7590.39
+ORD-007444,2024-06-03,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,1,23350.96,0.054,23350.96,1260.95,22090.01,18541.57,18541.57,3548.44
+ORD-007524,2024-09-15,South,Telangana,Hyderabad,Online,Small Business,Technology,Headphones,2,3155.74,0.105,6311.48,662.71,5648.77,1900.23,3800.46,1848.31
+ORD-007580,2025-12-27,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Smartphone,1,23337.47,0.038,27538.21,1046.45,26491.76,18060.55,18060.55,8431.21
+ORD-007593,2025-07-18,South,Kerala,Kochi,Online,Consumer,Technology,Monitor,4,14681.32,0.02,58725.28,1174.51,57550.77,10333.57,41334.28,16216.49
+ORD-007635,2024-11-15,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,14087.95,0.03,16623.78,498.71,16125.07,10345.15,10345.15,5779.92
+ORD-007657,2025-06-26,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,4,51803.22,0.116,207212.88,24036.69,183176.19,39992.45,159969.8,23206.39
+ORD-007744,2025-02-10,South,Telangana,Hyderabad,Online,Consumer,Technology,Smartphone,1,22387.04,0.044,22387.04,985.03,21402.01,17189.12,17189.12,4212.89
+ORD-007765,2024-10-05,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Headphones,2,3143.47,0.015,7418.59,111.28,7307.31,1866.21,3732.42,3574.89
+ORD-007907,2024-02-04,South,Telangana,Hyderabad,Online,Corporate,Technology,Headphones,2,3255.3,0.195,6510.6,1269.57,5241.03,1931.14,3862.28,1378.75
+ORD-008018,2025-04-12,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Smartphone,3,24711.15,0.017,74133.45,1260.27,72873.18,17932.14,53796.42,19076.76
+ORD-008039,2025-10-24,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,24712.86,0.132,29161.17,3849.27,25311.9,17571.49,17571.49,7740.41
+ORD-008116,2025-02-28,South,Kerala,Kochi,Online,Corporate,Technology,Smartphone,1,23858.4,0.103,23858.4,2457.42,21400.98,17607.39,17607.39,3793.59
+ORD-008131,2025-07-14,South,Karnataka,Bengaluru,Online,Small Business,Technology,Laptop,2,52036.01,0.025,104072.02,2601.8,101470.22,39802.7,79605.4,21864.82
+ORD-008135,2025-02-04,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,2,50109.75,0.06,100219.5,6013.17,94206.33,39833.69,79667.38,14538.95
+ORD-008149,2025-08-10,South,Kerala,Kochi,Online,Small Business,Technology,Smartphone,1,24354.38,0.081,24354.38,1972.7,22381.68,18317.96,18317.96,4063.72
+ORD-008213,2025-10-11,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Smartphone,3,23678.08,0.104,83820.4,8717.32,75103.08,18209.36,54628.08,20475.0
+ORD-008224,2025-09-14,South,Kerala,Kochi,Online,Consumer,Technology,Smartphone,1,25004.25,0.158,25004.25,3950.67,21053.58,17358.91,17358.91,3694.67
+ORD-008290,2025-09-22,South,Karnataka,Bengaluru,Online,Corporate,Technology,Headphones,1,3136.78,0.092,3136.78,288.58,2848.2,1953.11,1953.11,895.09
+ORD-008295,2025-01-06,South,Kerala,Kochi,Online,Small Business,Technology,Headphones,1,3123.45,0.209,3123.45,652.8,2470.65,1935.24,1935.24,535.41
+ORD-008331,2025-06-16,South,Karnataka,Bengaluru,Online,Corporate,Technology,Laptop,3,53660.09,0.1,160980.27,16098.03,144882.24,39659.83,118979.49,25902.75
+ORD-008395,2024-07-18,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,2,15236.11,0.146,30472.22,4448.94,26023.28,10064.0,20128.0,5895.28
+ORD-008476,2025-06-14,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Headphones,1,3341.6,0.162,3341.6,541.34,2800.26,1928.46,1928.46,871.8
+ORD-008507,2025-01-31,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Headphones,1,3147.66,0.104,3147.66,327.36,2820.3,1946.12,1946.12,874.18
+ORD-008571,2024-11-17,South,Karnataka,Bengaluru,Online,Small Business,Technology,Smartphone,1,23623.7,0.054,27875.97,1505.3,26370.67,18081.67,18081.67,8289.0
+ORD-008590,2025-07-27,South,Kerala,Kochi,Online,Corporate,Technology,Laptop,1,50989.48,0.126,50989.48,6424.67,44564.81,39215.67,39215.67,5349.14
+ORD-008605,2025-02-19,South,Kerala,Kochi,Online,Corporate,Technology,Laptop,1,51061.71,0.212,51061.71,10825.08,40236.63,37949.77,37949.77,2286.86
+ORD-008637,2025-04-08,South,Telangana,Hyderabad,Online,Consumer,Technology,Smartphone,2,22860.71,0.026,45721.42,1188.76,44532.66,17437.2,34874.4,9658.26
+ORD-008642,2025-11-15,South,Telangana,Hyderabad,Online,Small Business,Technology,Laptop,1,52863.23,0.006,62378.61,374.27,62004.34,38052.97,38052.97,23951.37
+ORD-008652,2024-08-17,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,1,3179.23,0.003,3179.23,9.54,3169.69,1898.36,1898.36,1271.33
+ORD-008690,2025-04-23,South,Kerala,Kochi,Online,Small Business,Technology,Headphones,1,3111.84,0.11,3111.84,342.3,2769.54,1826.01,1826.01,943.53
+ORD-008738,2025-01-24,South,Kerala,Kochi,Online,Small Business,Technology,Headphones,1,3472.83,0.035,3472.83,121.55,3351.28,1945.06,1945.06,1406.22
+ORD-008756,2024-04-01,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,2,13861.41,0.08,27722.82,2217.83,25504.99,10584.1,21168.2,4336.79
+ORD-008757,2025-01-20,South,Karnataka,Bengaluru,Online,Corporate,Technology,Monitor,1,14795.21,0.101,14795.21,1494.32,13300.89,9867.29,9867.29,3433.6
+ORD-008821,2024-02-29,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Headphones,2,2900.39,0.017,5800.78,98.61,5702.17,1813.49,3626.98,2075.19
+ORD-008889,2024-11-11,South,Kerala,Kochi,Online,Small Business,Technology,Smartphone,1,23672.75,0.013,27933.84,363.14,27570.7,18302.66,18302.66,9268.04
+ORD-008944,2024-10-14,South,Telangana,Hyderabad,Online,Small Business,Technology,Headphones,2,3270.23,0.174,7717.74,1342.89,6374.85,1850.99,3701.98,2672.87
+ORD-008949,2024-12-02,South,Karnataka,Bengaluru,Online,Corporate,Technology,Laptop,4,50209.06,0.089,236986.76,21091.82,215894.94,39276.08,157104.32,58790.62
+ORD-009016,2025-09-22,South,Karnataka,Bengaluru,Online,Small Business,Technology,Smartphone,2,24260.96,0.032,48521.92,1552.7,46969.22,18285.39,36570.78,10398.44
+ORD-009042,2024-07-12,South,Telangana,Hyderabad,Online,Corporate,Technology,Monitor,1,14978.03,0.047,14978.03,703.97,14274.06,10481.28,10481.28,3792.78
+ORD-009046,2025-04-27,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,2,52152.58,0.065,104305.16,6779.84,97525.32,38792.06,77584.12,19941.2
+ORD-009067,2024-10-28,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,1,3102.59,0.116,3661.06,424.68,3236.38,1903.93,1903.93,1332.45
+ORD-009191,2025-03-07,South,Telangana,Hyderabad,Online,Consumer,Technology,Smartphone,1,24337.25,0.112,24337.25,2725.77,21611.48,17052.74,17052.74,4558.74
+ORD-009201,2025-08-20,South,Kerala,Kochi,Online,Small Business,Technology,Headphones,2,3305.97,0.03,6611.94,198.36,6413.58,1895.89,3791.78,2621.8
+ORD-009262,2025-02-20,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,1,52648.82,0.075,52648.82,3948.66,48700.16,39726.06,39726.06,8974.1
+ORD-009275,2025-12-16,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,25362.33,0.139,29927.55,4159.93,25767.62,18086.5,18086.5,7681.12
+ORD-009336,2025-05-09,South,Telangana,Hyderabad,Online,Consumer,Technology,Laptop,2,51387.61,0.048,102775.22,4933.21,97842.01,39832.7,79665.4,18176.61
+ORD-009341,2024-03-28,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,3,3088.51,0.147,9265.53,1362.03,7903.5,1942.57,5827.71,2075.79
+ORD-009360,2025-07-30,South,Karnataka,Bengaluru,Online,Corporate,Technology,Smartphone,2,24403.31,0.009,48806.62,439.26,48367.36,17935.37,35870.74,12496.62
+ORD-009369,2024-01-14,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Laptop,1,53863.93,0.085,53863.93,4578.43,49285.5,39607.11,39607.11,9678.39
+ORD-009382,2025-10-06,South,Telangana,Hyderabad,Online,Small Business,Technology,Monitor,1,15807.15,0.057,18652.44,1063.19,17589.25,10556.92,10556.92,7032.33
+ORD-009393,2024-04-03,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Monitor,4,15344.87,0.109,61379.48,6690.36,54689.12,10228.99,40915.96,13773.16
+ORD-009401,2024-06-15,South,Kerala,Kochi,Online,Corporate,Technology,Monitor,1,14346.81,0.041,14346.81,588.22,13758.59,10282.64,10282.64,3475.95
+ORD-009405,2024-08-01,South,Telangana,Hyderabad,Online,Consumer,Technology,Headphones,2,3317.69,0.188,6635.38,1247.45,5387.93,1850.42,3700.84,1687.09
+ORD-009456,2025-09-11,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Monitor,5,14386.04,0.065,71930.2,4675.46,67254.74,10009.52,50047.6,17207.14
+ORD-009466,2024-09-06,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,3,51265.16,0.062,153795.48,9535.32,144260.16,39121.1,117363.3,26896.86
+ORD-009489,2024-10-06,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Monitor,3,14410.82,0.047,51014.3,2397.67,48616.63,10651.37,31954.11,16662.52
+ORD-009495,2024-03-18,South,Kerala,Kochi,Online,Consumer,Technology,Smartphone,1,22482.45,0.065,22482.45,1461.36,21021.09,17525.28,17525.28,3495.81
+ORD-009524,2025-11-12,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,14471.07,0.046,17075.86,785.49,16290.37,10719.13,10719.13,5571.24
+ORD-009529,2025-05-27,South,Telangana,Hyderabad,Online,Consumer,Technology,Laptop,3,52883.1,0.064,158649.3,10153.56,148495.74,38483.93,115451.79,33043.95
+ORD-009655,2025-09-20,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,1,54069.0,0.036,54069.0,1946.48,52122.52,39180.5,39180.5,12942.02
+ORD-009667,2025-11-10,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,2,51431.1,0.181,121377.4,21969.31,99408.09,41103.45,82206.9,17201.19
+ORD-009684,2024-07-02,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Laptop,1,51451.78,0.1,51451.78,5145.18,46306.6,38480.1,38480.1,7826.5
+ORD-009718,2025-10-18,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,3,14297.12,0.085,50611.8,4302.0,46309.8,10528.66,31585.98,14723.82
+ORD-009746,2025-04-07,South,Telangana,Hyderabad,Online,Small Business,Technology,Headphones,4,3242.96,0.069,12971.84,895.06,12076.78,1945.26,7781.04,4295.74
+ORD-009747,2024-02-06,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,1,3276.48,0.059,3276.48,193.31,3083.17,1815.0,1815.0,1268.17
+ORD-009827,2025-01-11,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,24826.74,0.014,24826.74,347.57,24479.17,18740.22,18740.22,5738.95
+ORD-009879,2025-08-31,South,Kerala,Kochi,Online,Consumer,Technology,Laptop,3,51692.58,0.058,155077.74,8994.51,146083.23,39340.58,118021.74,28061.49
+ORD-009948,2024-12-11,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Headphones,2,3211.75,0.16,7579.73,1212.76,6366.97,1894.94,3789.88,2577.09
+ORD-010038,2025-04-19,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,1,14149.82,0.023,14149.82,325.45,13824.37,10191.86,10191.86,3632.51
+ORD-010180,2024-07-21,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,3,24258.11,0.06,72774.33,4366.46,68407.87,17206.73,51620.19,16787.68
+ORD-010213,2025-08-25,South,Karnataka,Bengaluru,Online,Small Business,Technology,Monitor,2,14637.28,0.062,29274.56,1815.02,27459.54,10529.85,21059.7,6399.84
+ORD-010237,2024-10-28,South,Tamil Nadu,Chennai,Online,Small Business,Technology,Laptop,2,52343.15,0.082,123529.83,10129.45,113400.38,38797.69,77595.38,35805.0
+ORD-010240,2025-08-26,South,Kerala,Kochi,Online,Consumer,Technology,Monitor,1,14069.44,0.011,14069.44,154.76,13914.68,10532.1,10532.1,3382.58
+ORD-010264,2025-07-18,South,Telangana,Hyderabad,Online,Corporate,Technology,Smartphone,3,24611.58,0.056,73834.74,4134.75,69699.99,19086.5,57259.5,12440.49
+ORD-010300,2025-07-27,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,1,50847.34,0.017,50847.34,864.4,49982.94,39476.86,39476.86,10506.08
+ORD-010315,2024-02-15,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,2,24794.12,0.034,49588.24,1686.0,47902.24,17652.15,35304.3,12597.94
+ORD-010466,2025-11-05,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Monitor,1,13959.55,0.084,16472.27,1383.67,15088.6,10187.96,10187.96,4900.64
+ORD-010578,2024-12-10,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,13764.85,0.077,16242.52,1250.67,14991.85,10415.42,10415.42,4576.43
+ORD-010613,2025-10-26,South,Kerala,Kochi,Online,Small Business,Technology,Laptop,2,51700.54,0.057,122013.27,6954.76,115058.51,38634.01,77268.02,37790.49
+ORD-010675,2025-04-18,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,3,50431.98,0.101,151295.94,15280.89,136015.05,38447.43,115342.29,20672.76
+ORD-010682,2024-08-14,South,Tamil Nadu,Chennai,Online,Corporate,Technology,Laptop,2,55780.09,0.061,111560.18,6805.17,104755.01,38379.35,76758.7,27996.31
+ORD-010693,2025-03-18,South,Kerala,Kochi,Online,Consumer,Technology,Monitor,1,15414.16,0.136,15414.16,2096.33,13317.83,10091.32,10091.32,3226.51
+ORD-010714,2024-12-25,South,Karnataka,Bengaluru,Online,Corporate,Technology,Monitor,2,14640.18,0.047,34550.82,1623.89,32926.93,10232.04,20464.08,12462.85
+ORD-010729,2025-10-27,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,3,25239.36,0.08,89347.33,7147.79,82199.54,18175.22,54525.66,27673.88
+ORD-010762,2024-01-19,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Smartphone,3,23847.69,0.106,71543.07,7583.57,63959.5,17113.36,51340.08,12619.42
+ORD-010925,2024-10-18,South,Telangana,Hyderabad,Online,Corporate,Technology,Laptop,1,54060.3,0.097,63791.15,6187.74,57603.41,41469.24,41469.24,16134.17
+ORD-010956,2024-06-06,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,1,50502.97,0.08,50502.97,4040.24,46462.73,39816.41,39816.41,6646.32
+ORD-010987,2025-09-22,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Headphones,1,3425.89,0.014,3425.89,47.96,3377.93,1924.32,1924.32,1453.61
+ORD-011008,2025-06-09,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,4,3308.07,0.057,13232.28,754.24,12478.04,1954.32,7817.28,4660.76
+ORD-011054,2025-04-19,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,15161.95,0.055,15161.95,833.91,14328.04,10800.93,10800.93,3527.11
+ORD-011069,2025-12-16,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,2,14142.95,0.089,33377.36,2970.59,30406.77,9918.78,19837.56,10569.21
+ORD-011075,2025-10-23,South,Kerala,Kochi,Online,Consumer,Technology,Headphones,3,3195.0,0.132,11310.3,1492.96,9817.34,1873.84,5621.52,4195.82
+ORD-011235,2024-06-08,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,3,53511.28,0.053,160533.84,8508.29,152025.55,39305.5,117916.5,34109.05
+ORD-011238,2024-05-15,South,Telangana,Hyderabad,Online,Consumer,Technology,Monitor,1,14427.17,0.037,14427.17,533.81,13893.36,10605.15,10605.15,3288.21
+ORD-011256,2025-07-22,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Monitor,3,14685.43,0.037,44056.29,1630.08,42426.21,9815.2,29445.6,12980.61
+ORD-011356,2024-04-16,South,Kerala,Kochi,Online,Consumer,Technology,Monitor,2,14259.58,0.18,28519.16,5133.45,23385.71,10030.4,20060.8,3324.91
+ORD-011377,2025-05-12,South,Telangana,Hyderabad,Online,Corporate,Technology,Smartphone,1,25159.53,0.196,25159.53,4931.27,20228.26,17937.01,17937.01,2291.25
+ORD-011455,2025-09-29,South,Karnataka,Bengaluru,Online,Consumer,Technology,Headphones,5,3368.84,0.062,16844.2,1044.34,15799.86,1925.56,9627.8,6172.06
+ORD-011535,2025-05-29,South,Karnataka,Bengaluru,Online,Consumer,Technology,Laptop,1,52831.07,0.036,52831.07,1901.92,50929.15,41353.33,41353.33,9575.82
+ORD-011542,2025-12-21,South,Karnataka,Bengaluru,Online,Consumer,Technology,Monitor,2,14974.96,0.021,35340.91,742.16,34598.75,10596.92,21193.84,13404.91
+ORD-011565,2024-04-29,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,2,50074.66,0.01,100149.32,1001.49,99147.83,39704.04,79408.08,19739.75
+ORD-011663,2025-03-25,South,Karnataka,Bengaluru,Online,Small Business,Technology,Laptop,2,52745.81,0.013,105491.62,1371.39,104120.23,38803.14,77606.28,26513.95
+ORD-011883,2025-07-11,South,Karnataka,Bengaluru,Online,Consumer,Technology,Smartphone,1,22836.98,0.145,22836.98,3311.36,19525.62,17566.57,17566.57,1959.05
+ORD-011887,2024-09-23,South,Kerala,Kochi,Online,Corporate,Technology,Laptop,1,51076.19,0.038,51076.19,1940.9,49135.29,38744.16,38744.16,10391.13
+ORD-011906,2024-10-03,South,Tamil Nadu,Chennai,Online,Consumer,Technology,Laptop,4,54332.96,0.091,256451.57,23337.09,233114.48,38357.84,153431.36,79683.12
+ORD-011921,2024-07-17,South,Karnataka,Bengaluru,Online,Corporate,Technology,Smartphone,2,25094.46,0.046,50188.92,2308.69,47880.23,18174.06,36348.12,11532.11
+ORD-011999,2024-01-03,South,Kerala,Kochi,Online,Small Business,Technology,Laptop,2,46943.98,0.045,93887.96,4224.96,89663.0,40095.54,80191.08,9471.92

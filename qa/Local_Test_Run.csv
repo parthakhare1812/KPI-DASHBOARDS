@@ -1,0 +1,7 @@
+test_id,description,status,actual
+DQ-01,No missing values,PASS,0
+DQ-02,Unique order IDs,PASS,0
+DQ-03,Positive quantities,PASS,0
+KPI-01,Net revenue formula,PASS,0
+KPI-02,Profit formula,PASS,0
+AGG-01,Region aggregation,PASS,regional sum compared to grand total

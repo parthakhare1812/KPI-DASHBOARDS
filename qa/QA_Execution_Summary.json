@@ -1,0 +1,9 @@
+{
+  "total_tests": 19,
+  "passed": 19,
+  "failed": 0,
+  "pass_rate_pct": 100.0,
+  "execution_date": "2026-12-27",
+  "scope": "Automated dataset, KPI, aggregation, filter-logic and CSV round-trip checks",
+  "limitations": "This is not a browser-based end-to-end test of the live Streamlit UI and not independent human UAT."
+}

@@ -1,0 +1,17 @@
+I built a Sales Performance & KPI Intelligence Dashboard as an end-to-end Business Analyst portfolio project.
+
+The goal was to simulate how a multi-region retail business could bring sales, profitability, discounting and channel performance into one decision-support view.
+
+What I worked on:
+• Translated a business scenario into requirements and measurable KPIs
+• Created and validated 12,000 synthetic order records
+• Explored regional, product/category and channel performance
+• Built an interactive dashboard using Python, Pandas, Streamlit and Plotly
+• Documented stakeholder assumptions, requirements traceability and process flows
+• Added automated QA, with 19/19 checks passing; UAT scenarios are documented and pending execution
+
+My biggest takeaway: a dashboard starts with business questions and trustworthy KPI definitions—not charts alone.
+
+This is a fictional portfolio simulation using synthetic data, not a real client engagement or actual business performance report.
+
+#BusinessAnalysis #DataAnalytics #Python #Streamlit #DataVisualization #BusinessIntelligence #PortfolioProject #AspiringBusinessAnalyst
